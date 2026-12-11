@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/memorypage.tsx","./src/data/mockvectorstore.ts","./src/services/handvision.ts","./src/services/nttaiservice.ts","./src/services/signrecognition.ts"],"version":"5.6.3"}

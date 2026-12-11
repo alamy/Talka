@@ -1,0 +1,37 @@
+[
+  {
+    "id": "axet",
+    "term": "aXet",
+    "context": "Governança responsável de IA, com rastreabilidade, segurança e supervisão humana ao longo do ciclo de vida.",
+    "keywords": ["governança", "responsabilidade", "segurança", "ia", "contexto"],
+    "signIds": ["help", "hello"]
+  },
+  {
+    "id": "client-zero",
+    "term": "Client Zero",
+    "context": "Prática de validar soluções e experiências internamente antes de levá-las aos clientes.",
+    "keywords": ["validação", "interno", "experiência", "cliente", "inovação"],
+    "signIds": ["yes", "v-sign"]
+  },
+  {
+    "id": "feedback",
+    "term": "1:1 Feedback",
+    "context": "Conversa individual e contínua para alinhamento, desenvolvimento e troca de feedback.",
+    "keywords": ["conversa", "pessoa", "alinhamento", "feedback", "ajuda"],
+    "signIds": ["help", "yes"]
+  },
+  {
+    "id": "squad",
+    "term": "Squad",
+    "context": "Equipe multidisciplinar que colabora em torno de objetivos e entregas compartilhados.",
+    "keywords": ["equipe", "colaboração", "objetivo", "entrega", "inovação"],
+    "signIds": ["hello", "v-sign"]
+  },
+  {
+    "id": "ntt-data",
+    "term": "NTT DATA — Inovação e Acessibilidade",
+    "context": "Compromisso da NTT DATA em criar inovação com impacto, inclusão e acessibilidade.",
+    "keywords": ["ntt", "data", "inovação", "acessibilidade", "inclusão"],
+    "signIds": ["v-sign"]
+  }
+]
